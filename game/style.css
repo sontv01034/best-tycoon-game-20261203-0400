@@ -1,0 +1,26 @@
+/* Lantern Row — the page chrome around the canvas. The game itself is drawn
+   on the canvas; this only centres it on a dark page. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #120a24;
+  color: #f4ead8;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #241a3f;
+}
+.hint {
+  font-size: 14px;
+  color: #b8a888;
+  text-align: center;
+}
